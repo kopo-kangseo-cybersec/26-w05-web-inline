@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
 	style.textContent = `
 		.nav-menu-toggle { display: none; }
 		@media (max-width: 768px) {
-			nav .nav-menu-toggle { display: flex; flex-direction: column; gap: 5px; justify-content: center; padding: 10px; border: 0; background: transparent; cursor: pointer; }
+			nav .nav-menu-toggle { display: flex; flex-direction: column; gap: 5px; justify-content: center; padding: 10px; border: 0; background: transparent; color: inherit; cursor: pointer; }
 			nav .nav-menu-toggle span { display: block; width: 24px; height: 2px; background: currentColor; }
 			nav .nav-links { display: none; }
 			nav .nav-links.is-open { display: flex; flex-direction: column; }

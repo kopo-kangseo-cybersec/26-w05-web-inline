@@ -1,4 +1,8 @@
-# 26-w04-web-inline
+# 시큐닥터 — 보안회사 웹사이트
+
+배포 주소: https://oska0706.github.io/26-w05-web-inline/
+
+`guide.md`의 nav / hero / services / about / contact 구조와 기존 시큐닥터 디자인을 유지했습니다. 모바일 메뉴 구현은 `gh-pages` 브랜치에 이미 있었지만 제출용 `dev`에는 반영되지 않았습니다. 기존 구현 커밋을 `dev`에 fast-forward로 반영했습니다. 768px 이하에서 메뉴 버튼을 누르면 링크를 펼치거나 접고 `aria-expanded`와 버튼 이름을 함께 갱신합니다. 연락처는 예시 값입니다.
 
 5주차 실습① — **보안회사 원페이지 웹사이트 (인라인 제작)**
 
